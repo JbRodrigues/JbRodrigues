@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:030803,60:0a2a12,100:146629&text=JULIO%20BISAIA&fontColor=3dff6e&fontSize=60&fontAlignY=38&desc=CH%2003%20%E2%80%94%20AV1%20%E2%96%B8%20GITHUB&descAlignY=60&descSize=16&animation=fadeIn" alt="Julio Bisaia — CH 03" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:030803,60:0a2a12,100:146629&text=JULIO%20BISAIA&fontColor=3dff6e&fontSize=60&fontAlignY=38&descAlignY=60&descSize=16&animation=fadeIn" alt="Julio Bisaia" />
 </p>
 
 <!-- TEXTO DIGITANDO -->
@@ -48,11 +48,7 @@ Gosto de testar linguagens novas (já passei por Go e Ruby) e de construir ferra
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Explorando**
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 
 ## ▶ QUESTS CONCLUÍDAS
 
@@ -62,13 +58,6 @@ Gosto de testar linguagens novas (já passei por Go e Ruby) e de construir ferra
 | ★ [mktools](https://github.com/JbRodrigues/mktools) | Uma página reunindo ferramentas do dia a dia | JavaScript |
 | ★ [SGO](https://github.com/JbRodrigues/SGO) | Sistema de Gerenciamento Online | PHP |
 | ★ [AstroProject](https://github.com/JbRodrigues/AstroProject) | Site com Astro e componentes em Svelte | Astro · Svelte |
-
-## ▶ HIGH SCORES
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jbrodrigues&show_icons=true&hide_border=true&bg_color=030803&title_color=3dff6e&text_color=c9ffd6&icon_color=3dff6e" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jbrodrigues&layout=compact&langs_count=8&hide_border=true&bg_color=030803&title_color=3dff6e&text_color=c9ffd6&icon_color=3dff6e" alt="Top Languages" />
-</p>
 
 ## ▶ CONTRIBUTION SNAKE
 
@@ -84,5 +73,4 @@ Gosto de testar linguagens novas (já passei por Go e Ruby) e de construir ferra
 <p align="center">
   <b>CONTINUE?</b><br/>
   Vamos construir algo juntos. Me chame no LinkedIn ou por e-mail.<br/>
-  <sub>SLEEP ▸ 90 MIN █</sub>
 </p>
