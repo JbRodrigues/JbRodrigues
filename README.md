@@ -59,17 +59,6 @@ Gosto de testar linguagens novas (já passei por Go e Ruby) e de construir ferra
 | ★ [SGO](https://github.com/JbRodrigues/SGO) | Sistema de Gerenciamento Online | PHP |
 | ★ [AstroProject](https://github.com/JbRodrigues/AstroProject) | Site com Astro e componentes em Svelte | Astro · Svelte |
 
-## ▶ CONTRIBUTION SNAKE
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JbRodrigues/JbRodrigues/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/JbRodrigues/JbRodrigues/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições" />
-  </picture>
-</p>
-
----
-
 <p align="center">
   <b>CONTINUE?</b><br/>
   Vamos construir algo juntos. Me chame no LinkedIn ou por e-mail.<br/>
